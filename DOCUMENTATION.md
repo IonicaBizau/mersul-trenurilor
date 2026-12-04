@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Information about a given train ID.
 
 #### Params
-
 - **Number** `id`: The train ID (e.g. `367`, not IR367)
 
 #### Return
